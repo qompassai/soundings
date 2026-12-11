@@ -1,0 +1,61 @@
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-11",
+            "generator": "fleet shape-cure lane C 2026-12-11 (authored from repo manifest + README; not install-generated)",
+            "sourceCommit": "7797746"
+          },
+          "implementation": "rust-library",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/soundings/bin/sounding",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/soundings"
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Soundings: a lightweight scheduler for heterogeneous GPU/CPU workstations - capability-aware leases with memory budgets, TTLs, and a fail-closed launcher (the binary is sounding). Name reservation; implementation in development. No binary is installed: the invocation is the declared /opt path of record and no install-generated identity exists.",
+  "documentationUrl": "https://github.com/qompassai/soundings",
+  "name": "Soundings",
+  "provider": {
+    "organization": "Qompass AI",
+    "url": "https://qompass.ai"
+  },
+  "skills": [
+    {
+      "description": "Capability-aware leases with memory budgets and TTLs, and a fail-closed launcher.",
+      "id": "workstation-scheduling",
+      "name": "Workstation scheduling",
+      "tags": [
+        "mcp",
+        "soundings"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/soundings/bin/sounding"
+    }
+  ],
+  "version": "0.1.0"
+}
